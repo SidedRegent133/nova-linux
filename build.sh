@@ -32,9 +32,8 @@ mkdir -p "${BUILD_DIR}" "${OUT_DIR}"
 rm -rf "${PROFILE_DIR}"
 cp -a "${ARCHISO_RELENG}" "${PROFILE_DIR}"
 
-# Keep the upstream releng bootloader configuration; replace its package list
-# with Nova's selected packages and overlay Nova's filesystem customizations.
-cp "${PROJECT_DIR}/packages.x86_64" "${PROFILE_DIR}/packages.x86_64"
+# Preserve Archiso's required live-boot packages and add Nova's desktop packages.
+cat "${PROJECT_DIR}/packages.x86_64" >> "${PROFILE_DIR}/packages.x86_64"
 cp "${PROJECT_DIR}/profile/profiledef.sh" "${PROFILE_DIR}/profiledef.sh"
 cp -a "${PROJECT_DIR}/profile/airootfs/." "${PROFILE_DIR}/airootfs/"
 
