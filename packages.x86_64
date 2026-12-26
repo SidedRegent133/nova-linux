@@ -1,0 +1,47 @@
+# Nova Linux desktop base
+base
+linux
+linux-firmware
+mkinitcpio
+mkinitcpio-archiso
+
+# KDE Plasma desktop and display stack
+plasma-meta
+sddm
+konsole
+dolphin
+ark
+kate
+firefox
+xorg-server
+xorg-xwayland
+wayland
+wayland-protocols
+
+# Networking, audio and desktop essentials
+networkmanager
+plasma-nm
+pipewire
+pipewire-alsa
+pipewire-pulse
+wireplumber
+alsa-utils
+bluez
+bluez-utils
+flatpak
+
+# Graphics and gaming utilities (hardware-neutral starter set)
+mesa
+vulkan-icd-loader
+vulkan-radeon
+vulkan-intel
+gamemode
+mangohud
+gamescope
+
+# Useful system tools
+git
+nano
+htop
+unzip
+wget
