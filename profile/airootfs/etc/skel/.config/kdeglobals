@@ -1,0 +1,17 @@
+[General]
+ColorScheme=NovaDark
+Name=NovaDark
+[KDE]
+widgetStyle=Breeze
+[Colors:Window]
+BackgroundNormal=20,22,32
+ForegroundNormal=235,238,245
+[Colors:View]
+BackgroundNormal=15,17,26
+ForegroundNormal=235,238,245
+[Colors:Button]
+BackgroundNormal=34,37,52
+ForegroundNormal=235,238,245
+[Colors:Selection]
+BackgroundNormal=125,75,220
+ForegroundNormal=255,255,255
